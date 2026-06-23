@@ -1,0 +1,75 @@
+﻿/* Sfondo scuro e font da terminale per l'intera pagina */
+h1, p, th, td {
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+}
+
+h1 {
+    color: #ffb100; /* Oro classico Deus Ex */
+    text-shadow: 0 0 10px rgba(255, 177, 0, 0.7);
+    font-weight: bold;
+    border-bottom: 2px solid #ffb100;
+    padding-bottom: 10px;
+}
+
+p {
+    color: #00ff66; /* Verde fosforico Cyberpunk per i sottotitoli */
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Restyling totale della tabella */
+.table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: rgba(10, 10, 15, 0.9); /* Nero profondo */
+    border: 1px solid #ffb100;
+    box-shadow: 0 0 15px rgba(255, 177, 0, 0.2);
+}
+
+    /* Intestazione Tabella */
+    .table thead tr {
+        background-color: #ffb100;
+    }
+
+    .table th {
+        color: #000000 !important; /* Testo nero su fondo oro */
+        padding: 12px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        border: 1px solid #000;
+    }
+
+    /* Righe e Celle */
+    .table tbody tr {
+        border-bottom: 1px solid rgba(255, 177, 0, 0.3);
+        transition: all 0.2s ease-in-out;
+    }
+
+        /* Effetto Glitch/Hover quando passi il mouse sulle righe */
+        .table tbody tr:hover {
+            background-color: rgba(255, 177, 0, 0.15);
+            box-shadow: inset 0 0 10px rgba(255, 177, 0, 0.5);
+            cursor: crosshair;
+        }
+
+    .table td {
+        padding: 12px;
+        color: #ffb100;
+        text-shadow: 0 0 5px rgba(255, 177, 0, 0.5);
+        border: 1px solid rgba(255, 177, 0, 0.2);
+    }
+
+/* Animazione di Loading in stile prompt di comando */
+em {
+    color: #ff0055; /* Rosso Neon */
+    font-style: normal;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
